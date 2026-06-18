@@ -1,0 +1,19 @@
+Test 1:
+Input: Coffee Cups Set
+Expected: Coffee Cups Set
+
+Test 2:
+Input: طقم فناجين قهوة
+Expected: طقم فناجين قهوة
+
+Test 3:
+Input: סט ספלי קפה
+Expected: סט ספלי קפה
+
+Test 4:
+Input: Electric Blender
+Expected: Electric Blender
+
+Test 5:
+Input: Product under 100
+Expected: Product price less than 100

@@ -1,0 +1,7 @@
+Cookware Set|طقم قدور ستانلس|סט סירים מנירוסטה|250|Kitchen
+Coffee Cups Set|طقم فناجين قهوة|סט ספלי קפה|80|Hospitality
+Electric Blender|خلاط كهربائي|בלנדר חשמלי|150|Electrical
+Food Storage Containers|طقم علب حفظ الطعام|סט קופסאות אחסון|60|Kitchen
+Laundry Basket|سلة غسيل|סל כביסה|45|Organization
+Electric Kettle|غلاية كهربائية|קומקום חשמלי|120|Electrical
+Serving Set|طقم تقديم ضيافة|סט הגשה|180|Hospitality
